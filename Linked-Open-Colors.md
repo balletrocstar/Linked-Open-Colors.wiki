@@ -5,6 +5,7 @@ The code of the original project is located at https://bitbucket.org/moreways/lo
 [This](https://github.com/balletrocstar/Linked-Open-Colors) repository is also a clone of the code.
 
 Since this code is from 2011, it does not work with today's versions of software.
+
 Disclaimer: I've only tested this on Windows, I can't guarantee it will work on a different OS.
 
 ###Downloads
