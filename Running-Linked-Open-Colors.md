@@ -2,7 +2,7 @@ Linked Open Colors is a was published April Fools Day, 2011 and was created as a
 
 The code of the original project is located at https://bitbucket.org/moreways/loc and I forked it [here](https://bitbucket.org/sjeter1874/loc). 
 
-[This](https://github.com/balletrocstar/Linked-Open-Colors) repository is also a clone of the code.
+This repository is also a clone of the code.
 
 Since this code is from 2011, it does not work with today's versions of software.
 
