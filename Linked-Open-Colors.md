@@ -8,7 +8,7 @@ Since this code is from 2011, it does not work with today's versions of software
 
 Disclaimer: I've only tested this on Windows, I can't guarantee it will work on a different OS.
 
-###Downloads
+###Download
 * [Python 2.7.1](https://www.python.org/download/releases/2.7.1/)
 * Django 1.2
 * [Python Imaging Library](http://www.pythonware.com/products/pil/)
@@ -32,9 +32,8 @@ Disclaimer: I've only tested this on Windows, I can't guarantee it will work on 
 * Delete google_appengine folder
 * Replace with google_appengine_prerelease_1_4_3\google_appengine folder
 
-Now you can run the code as instructed in the README
+Now you can run the code as instructed in the README:
 * For Google App Engine SDK, you should run:
     * ln -s \path\to\google_appengine .google_appengine
 * Now you can launch it:
     * python manage.py runserver
-
