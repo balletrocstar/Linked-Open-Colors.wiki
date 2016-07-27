@@ -1,4 +1,4 @@
-Linked Open Colors was published April Fools Day, 2011 and has since been taken down from the server. Links like [this](http://linkedopencolors.appspot.com/color/rgb/fff000) no longer work. For those of us that wish to use this dataset, this may be discouraging; however, it is possible to run the code yourself.
+Linked Open Colors is a was published April Fools Day, 2011 and was created as an initiative to promote linked data. Unfortunately, links such as [these](http://linkedopencolors.appspot.com/colors/css/red) no longer work. In order to use this data as described at https://github.com/timrdf/vsr/wiki/Linked-Open-Colors, you're going to have to run the code yourself.
 
 The code of the original project is located at https://bitbucket.org/moreways/loc and I forked it [here](https://bitbucket.org/sjeter1874/loc). 
 
