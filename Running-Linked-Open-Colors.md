@@ -19,21 +19,21 @@ Disclaimer: I've only tested this on Windows, I can't guarantee it will work on 
 ###Set up
 * Download Python 2.7.1 from the download links
 * Make sure Python is added to your path
-    * Check using "echo %PATH%" (without quotations) in your command line
-    * If it is not present use "set PATH=%PATH%;\path\to\Python2.7.1;\path\to\Python2.7.1\Scripts;" (without quotations)
+    * Check using `echo %PATH%` in your command line
+    * If it is not present use `set PATH=%PATH%;\path\to\Python2.7.1;\path\to\Python2.7.1\Scripts;` 
 * Download Django 1.2
-    * easily done using "pip install Django==1.2" (without quotations)
-    * if that does not work, you can use "python -m pip install Django==1.2" (without quotations)
+    * easily done using `pip install Django==1.2`
+    * if that does not work, you can use `python -m pip install Django==1.2`
 * Run Python Imaging Library installer
 * Run PyYAML installer
-* Run Google App Engine 1.8.1.msi
+* Run `Google App Engine 1.8.1.msi`
 * Go to folder Google App Engine was installed
-    * path is most likely C:\Program Files\Google
-* Delete google_appengine folder
-* Replace with google_appengine_prerelease_1_4_3\google_appengine folder
+    * path is most likely `C:\Program Files\Google`
+* Delete `google_appengine` folder
+* Replace with `google_appengine_prerelease_1_4_3\google_appengine` folder
 
 Now you can run the code as instructed in the README:
 * For Google App Engine SDK, you should run:
-    * ln -s \path\to\google_appengine .google_appengine
+    * `ln -s \path\to\google_appengine .google_appengine`
 * Now you can launch it:
-    * python manage.py runserver
+    * `python manage.py runserver`
